@@ -1,0 +1,78 @@
+body
+{
+    background: aquamarine;
+    /* altura del explorador Vh, ancho de explorador Vw.*/
+    width: 80vw;
+    height: 80vh;
+}
+
+.content1
+{
+    /* Posicion de los objetos de manera flexible*/
+    display: flex;
+    /* Posicion de los objetos horizontal y vertical 
+        row, column, row-reverse, column-reverse
+    */
+    /*separar las piezas */
+    gap: 15px;
+    flex-direction: row;
+    .caja1, .caja2, .caja3, .caja4
+    {
+        background-color: blue;
+        padding: 20px;
+        border-radius: 20px 0;
+    }
+}
+
+.content2
+{
+    /* Posicion de los objetos de manera flexible*/
+    display: flex;
+    /* Posicion de los objetos horizontal y vertical 
+        row, column, row-reverse, column-reverse
+    */
+    flex-direction: column;
+    .caja1, .caja2, .caja3, .caja4
+    {
+        background-color: green;
+        width: 30%;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 20px 0;
+    }
+}
+
+.content3
+{
+    /* Posicion de los objetos de manera flexible*/
+    display: flex;
+    /* Posicion de los objetos horizontal y vertical 
+        row, column, row-reverse, column-reverse
+    */
+    flex-direction: row-reverse;
+    .caja1, .caja2, .caja3, .caja4
+    {
+        background-color: rgb(210, 210, 36);
+        padding: 20px;
+        margin: 10px;
+        border-radius: 20px 0;
+    }
+}
+
+.content4
+{
+    /* Posicion de los objetos de manera flexible*/
+    display: flex;
+    /* Posicion de los objetos horizontal y vertical 
+        row, column, row-reverse, column-reverse
+    */
+    flex-direction: column-reverse;
+    .caja1, .caja2, .caja3, .caja4
+    {
+        background-color: rgb(192, 21, 137);
+        width: 30%;
+        padding: 20px;
+        margin: 10px;
+        border-radius: 20px 0;
+    }
+}

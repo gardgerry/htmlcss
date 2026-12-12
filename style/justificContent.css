@@ -1,0 +1,76 @@
+.content1
+{
+    background-color: green;
+    display: flex;
+    height: 50vh;
+    width: 100vw;
+    /* alineacion de las cajas 
+    align-items arriba a abajo
+    justify-content izquierda a derecha*/
+    align-items: center;
+    /*
+    flex-start, flex-end, center, space-between, space-around, space-evenly
+
+    */
+    justify-content: center; 
+    gap: 10px;
+    .uno
+    {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        border-radius: 10px;
+        color: #fff;
+        display: flex;
+        /* alineaccion hasta el texto */
+        align-items: center;
+        justify-content: flex-start;
+        .caja1, .caja2, .caja3
+        {
+            background-color: rgb(230, 213, 25);
+        }
+        .caja4, .caja5, .caja6
+        {
+            background-color: aqua;
+        }
+    }
+   
+    .dos
+    {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        border-radius: 10px;
+        color: #fff;
+        display: flex;
+        /* alineaccion hasta el texto */
+        align-items: center;
+        justify-content: center;
+        .caja4, .caja5, .caja6
+        {
+            background-color: aqua;
+        }
+    }
+
+    .tres
+    {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        border-radius: 10px;
+        color: #fff;
+        display: flex;
+        /* alineaccion hasta el texto */
+        align-items: center;
+        justify-content: space-around;
+        .caja7, .caja8, .caja9
+        {
+            background-color: rgb(46, 175, 32);
+        }
+    }
+} 
+.salto
+{
+    flex-basis: 3%;
+    height: 0;
+}

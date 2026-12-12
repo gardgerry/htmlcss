@@ -1,0 +1,17 @@
+.content
+{
+    padding: 10px;
+    .caja1
+    {
+        border-radius: 15px 0px;
+    }
+    .caja2
+    {
+        /* agregar el contorno de la forma
+        solid,dashed
+        */
+        border: 4px solid black;
+        /* Borde de la forma */
+        border-radius: 23px;
+    }
+}

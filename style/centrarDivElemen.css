@@ -1,0 +1,39 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.content
+{
+    background-color: red;
+    display: flex;
+    height: 50vh;
+    width: 100vw;
+    /* alineacion de las cajas 
+    align-items arriba a abajo
+    justify-content izquierda a derecha*/
+    align-items: center;
+    /*
+    flex-start, flex-end, center, space-between, space-around, space-evenly
+
+    */
+    justify-content: center;
+    section
+    {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        border-radius: 10px;
+        color: #fff;
+        display: flex;
+        /* alineaccion hasta el texto */
+        align-items: center;
+        justify-content: center;
+        span
+        {
+            background-color: green;
+        }
+    }
+}
