@@ -7,10 +7,13 @@ como en word el interlineado*/
         line-height: 2;
         /*Separacion de letras*/
         letter-spacing: 2px;
+        text-align: justify;
     }
 }
 
-/* Centrado de los textos */
+/* Centrado de los textos 
+center, end, start, left, right, justity
+*/
 h2
 {
     text-align: center;

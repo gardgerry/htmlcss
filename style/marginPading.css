@@ -1,0 +1,23 @@
+.content
+{
+    p{
+        text-align: justify;
+        padding: 20px;
+    }
+
+    .caja1
+    {
+        background: red;
+    /* Al contenido lo habienta dentro de la caja en los pixeles*/
+        padding: 10px;
+    /* El margen se genera fuera del contenedor */
+        margin: 30px;
+    } 
+    .caja2 
+    {
+        background-color: rgb(193, 226, 47);
+        padding: 20px;
+        margin: 50px;
+    }
+}
+
