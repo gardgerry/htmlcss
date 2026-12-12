@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas de Semantica</title>
+    <!-- Esta es la forma correcta para agregar los estilos-->
+     <link rel="stylesheet" href="./style/semanticas.css">
+    <!-- Agregar de forma interna-->
+    <style>
+        a
+        {
+            color: orange;
+        }
+
+    </style>
+</head>
+<body>
+    <!--Encabezado-->
+            <!-- Agregando un estilo en linea que no es correcto-->
+    <header style="color:blue" id="contenedor">
+        <h2>Contiene un ENCABEZADO</h2>
+        <ul>
+            <li>Titulos</li>
+            <li>Logotipos</li>
+            <li>Menus de navegacion</li>
+        </ul>
+        <!--Menu de navegacion-->
+        <nav>
+            <a href="">Home</a>
+            <a href="">Servicios</a>
+            <a href="">Contacto</a>
+        </nav>
+    </header>
+    <!-- Contenido principal-->
+    <main>
+        <h2>Contenido PRINCIPAL</h2>
+        <p>aqui es a donde se pone el contenido de la pagina. es unica y debe englobar solo lo mas importante</p>
+        <!--Divir dentro de secciones-->
+        <section class="cards">
+            <h2>Seccion uno</h2>
+            <!-- Bloque de contenido independiente-->
+            <article>
+                <h3>Articulo 1</h3>
+            </article>
+        </section >
+        <section class="cards">
+            <h2>Seccion dos</h2>
+            <article>
+                <h3>Articulo 2</h3>
+            </article>
+        </section>
+    </main>
+    <!--Pie de pagina-->
+    <footer>
+        <h3>PIE DE PAGINA</h3>
+        <ul>
+            <li>Informacion de copyright &copy; 2026-PaginaPrincipal </li>
+            <li>enlaces</li>
+            <li>informacion de contacto</li>
+        </ul>
+    </footer>
+</body>
+</html>

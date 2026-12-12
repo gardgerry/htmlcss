@@ -1,0 +1,19 @@
+h2
+{
+    color: #22A6F2;
+}
+
+p
+{
+    color: rgb(227, 34, 6);
+}
+
+p span
+{
+    color: rgba(8, 193, 8, 0.4);
+}
+
+.nombre
+{
+    color: orange;
+}

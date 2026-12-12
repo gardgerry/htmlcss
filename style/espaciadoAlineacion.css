@@ -1,0 +1,17 @@
+/*  la altura de la linea espaciada 
+como en word el interlineado*/
+.contenedor
+{
+    .espacios
+    {
+        line-height: 2;
+        /*Separacion de letras*/
+        letter-spacing: 2px;
+    }
+}
+
+/* Centrado de los textos */
+h2
+{
+    text-align: center;
+}

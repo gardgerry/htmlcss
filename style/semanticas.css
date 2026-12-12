@@ -1,0 +1,17 @@
+/* fijate como se sobre escribe el codigo del header li */
+li
+{
+    color: brown;
+}
+
+/* id es unico */
+#contenedor
+{
+    background: green;
+}
+
+/* clase se pude reutilizar */
+.cards
+{
+    background: yellow;
+}

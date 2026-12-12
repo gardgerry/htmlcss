@@ -1,0 +1,21 @@
+
+/* Por default vienen en 16px */
+h2
+{
+    font-size: 48px;
+}
+p
+{
+    font-size: 200%;
+}
+/* del tamaño de la fuente del contenedor 16px */
+p span
+{
+    font-size: 1.7em;
+}
+
+/* Por default vienen en 16px */
+h3
+{
+    font-size: 3rem;
+}

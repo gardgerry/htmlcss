@@ -1,0 +1,10 @@
+/* Ancho de letra o grosor de letra*/
+h2
+{
+    font-weight: 700;
+}
+
+p
+{
+    font-weight: lighter;
+}

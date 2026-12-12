@@ -1,0 +1,32 @@
+/*Cargar un tipo de letra*/
+@font-face {
+  font-family: "personalizado";
+  src: url("../fonts/Bitcount_Grid_Double/BitcountGridDouble.ttf") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poly:ital@0;1&display=swap');
+
+/*Selector universal*/
+*
+{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/*Agregando las url desde google fonts*/
+h2
+{
+    font-family: "Poly";
+}
+
+p
+{
+    font-family: 'personalizado';
+}
+
+p span
+{
+    font-family: 'Poly';
+}
