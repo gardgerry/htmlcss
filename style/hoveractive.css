@@ -1,0 +1,82 @@
+.header
+{
+    background-color: beige;
+    grid-area: header;
+    /*cuando pase el teclado haga cambios de valores */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover
+    {
+        background-color: darkcyan;
+    }
+    /*cuando se de un click*/
+    &:active
+    {
+        background-color: blueviolet;
+    }
+}
+.nav
+{
+    background-color: bisque;
+    grid-area: nav;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover
+    {
+        background-color: darkcyan;
+    }
+    &:active
+    {
+        background-color: blueviolet;
+    }
+}
+.main
+{
+    background-color: blue;
+    grid-area: main;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover
+    {
+        background-color: darkcyan;
+    }
+    &:active
+    {
+        background-color: blueviolet;
+    }
+}
+.section
+{
+    background-color: brown;
+    grid-area: section;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover
+    {
+        background-color: darkcyan;
+    }
+    &:active
+    {
+        background-color: blueviolet;
+    }
+}
+.footer
+{
+    background-color: chartreuse;
+    grid-area: footer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    &:hover
+    {
+        background-color: darkcyan;
+    }
+    &:active
+    {
+        background-color: blueviolet;
+    }
+}
