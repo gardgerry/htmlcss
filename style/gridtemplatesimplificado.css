@@ -1,0 +1,50 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body
+{
+    height: 100vh;
+    /* organizacion de una grilla */
+    display: grid;
+    /*Distribucion de las areas 
+    de acuerdo al orden en que deseas que 
+    aparezcan los objetos*/
+    grid-template: 
+    "header header header" 80px
+    "nav main section" 1fr
+    "footer footer footer" 80px/ 
+    15% 1fr 18% 
+    ;
+    grid-gap: 10px;
+    margin: 10px;
+}
+.header
+{
+    background-color: beige;
+    grid-area: header;
+}
+.nav
+{
+    background-color: bisque;
+    grid-area: nav;
+}
+.main
+{
+    background-color: blue;
+    grid-area: main;
+}
+.section
+{
+    background-color: brown;
+    grid-area: section;
+}
+.footer
+{
+    background-color: chartreuse;
+    grid-area: footer;
+}

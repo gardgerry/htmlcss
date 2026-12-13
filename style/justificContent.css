@@ -5,7 +5,8 @@
     height: 50vh;
     width: 100vw;
     /* alineacion de las cajas 
-    align-items arriba a abajo
+    align-items arriba a abajo 
+    flex-start, flex-end, center, stretch, baseline
     justify-content izquierda a derecha*/
     align-items: center;
     /*
