@@ -3,5 +3,11 @@ Este se puede aplicar a contenedores
 */
 .cajaAnimada1
 {
-    background: linear-gradient(45deg  rgba(73, 106, 225, 0.4) rgba(25, 173, 94, 0.4))
+    background: linear-gradient(45deg,  rgb(73, 106, 225), rgb(117, 221, 6))
+}
+.cajaAnimada3
+{
+    background: radial-gradient(rgb(218, 101, 51), rgba(41, 154, 41, 0.4));
+    width: 100px;
+    height: 100px;
 }

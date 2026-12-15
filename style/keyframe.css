@@ -18,6 +18,15 @@
         /* Nombre de la animacion */
         animation: mover 2s infinite alternate-reverse;        position: relative;
     }
+    .cajaAnimada3
+    {
+        width: 100px;
+        height: 100px;
+        background-color: rgb(8, 137, 96);
+        color: white;
+        /* Nombre de la animacion */
+        animation: mover 2s infinite alternate-reverse;        position: relative;
+    }
 }
 
 @keyframes mover 
