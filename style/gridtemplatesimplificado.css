@@ -14,12 +14,19 @@ body
     /*Distribucion de las areas 
     de acuerdo al orden en que deseas que 
     aparezcan los objetos*/
-    grid-template: 
+    /*grid-template: 
     "header header header" 80px
     "nav main section" 1fr
     "footer footer footer" 80px/ 
     15% 1fr 18% 
-    ;
+    ;*/                              /* SE COMENTA POR LAS MEDIA QUERIES*/
+    grid-template: "header " 80px
+        "nav" 80px
+        "main" 1fr
+        "section" 80px
+        "footer" 80px/
+        1fr
+        ;
     grid-gap: 10px;
     margin: 10px;
 }

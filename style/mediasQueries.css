@@ -1,0 +1,48 @@
+body
+{
+    /*Dispositivo pequeño*/
+    @media (max-width:575px) {
+        grid-template:
+        "header " 80px
+        "nav" 80px
+        "main" 1fr
+        "section" 80px
+        "footer" 80px/
+        1fr
+        ;
+    }
+
+    /* moviles mediados*/
+    @media (min-width:576px) 
+    {
+        grid-template: 
+        "header header" 80px
+        "nav nav" 80px
+        "main section" 1fr
+        "footer footer " 80px/ 
+        15% 1fr 
+        ;
+    }
+    /*tabletas*/
+    @media (min-width:768px) 
+    {
+        grid-template: 
+        "header header" 80px
+        "nav main" 1fr
+        "section section" 1fr
+        "footer footer" 80px/ 
+        15% 1fr 
+        ;
+    }
+
+    /*Escritorios grandes*/
+     @media (min-width:992px) 
+    {
+        grid-template: 
+        "header header header" 80px
+        "nav main section" 1fr
+        "footer footer footer" 80px/ 
+        15% 1fr 18% 
+        ;
+    }
+}

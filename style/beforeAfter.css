@@ -1,0 +1,16 @@
+/* Agregar elemento que no esta en html*/
+.header
+{
+    /*Antes del elemento*/
+    &::before
+    {
+        content: "Este es el encabezado -";
+        background-color: blueviolet;
+    }
+    /*Despues del contenido*/
+    &::after
+    {
+        content: " - Despues del contenido";
+        background-color: brown;
+    }
+}
