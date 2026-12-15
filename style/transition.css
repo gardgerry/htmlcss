@@ -1,4 +1,11 @@
 .header
 {
+    /* all es para hacer cambios en todos lados
+    lineas, ease, ease-io, ease-io-out, ease-out
+    se pega al final 
+    transition: all 3s cubic-bezier(.17,.67,.83,.67)
+    */
     transition: background-color 3s, font-size 5s;
+    /* tiempo de espera para hacer la animacion*/
+    transition-delay: 0.5s;
 }

@@ -1,0 +1,43 @@
+.main
+{
+    .cajaAnimada
+    {
+        width: 200px;
+        height: 200px;
+        background-color: rgb(133, 52, 209);
+        color: white;
+        /* Nombre de la animacion */
+        animation: mover 2s infinite alternate-reverse;        position: relative;
+    }
+}
+
+@keyframes mover 
+{
+    /*
+    0%
+    {
+        left: 0;
+        background-color: brown;
+    }    
+    50%
+    {
+        left: 100px;
+        background-color: burlywood;
+    }
+    100%
+    {
+        left: 0;
+        background-color: brown;
+    }*/
+    from
+    {
+        left: 0;
+        background-color: brown;
+        transform: rotate(30deg);
+    }
+    to
+    {
+        left:100px;
+        background-color: chocolate;
+    }
+}
