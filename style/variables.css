@@ -1,0 +1,19 @@
+/*
+Propiedades personalizadas con valors que se pueden reutilizar
+en todas las hoja de estilos evitando la repeticion
+--main-color:black
+var (--main-color)
+*/
+:root
+{
+    --tipoLetra: 'Arial';
+    --color-primario: rgba(138, 123, 10, 0.467);
+}
+*
+{
+    font-family: var (--tipoLetra);
+}
+.footer
+{
+    background-color: var(--color-primario);
+}

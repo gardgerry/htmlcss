@@ -1,10 +1,19 @@
 .main
 {
-    .cajaAnimada
+    .cajaAnimada1
     {
-        width: 200px;
-        height: 200px;
+        width: 100px;
+        height: 100px;
         background-color: rgb(133, 52, 209);
+        color: white;
+        /* Nombre de la animacion */
+        animation: mover 2s infinite alternate-reverse;        position: relative;
+    }
+     .cajaAnimada2
+    {
+        width: 100px;
+        height: 100px;
+        background-color: rgb(8, 137, 96);
         color: white;
         /* Nombre de la animacion */
         animation: mover 2s infinite alternate-reverse;        position: relative;
@@ -32,12 +41,10 @@
     from
     {
         left: 0;
-        background-color: brown;
         transform: rotate(30deg);
     }
     to
     {
         left:100px;
-        background-color: chocolate;
     }
 }

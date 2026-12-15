@@ -1,0 +1,10 @@
+
+/* Muestra el comportamiento de las cajas*/
+.cajaAnimada1
+{
+    z-index: 0;
+}
+.cajaAnimada2
+{
+    z-index: 2;
+}

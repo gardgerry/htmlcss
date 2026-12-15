@@ -1,0 +1,9 @@
+/* desplazamiento-x, desplazamiento-y desenfoque extension color */
+.header,
+.nav,
+.main,
+.section,
+.footer
+{
+    box-shadow: 5px 5px 10px .3px salmon ;
+}
